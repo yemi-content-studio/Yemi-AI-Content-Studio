@@ -38,7 +38,7 @@ footer{text-align:center;color:#7891aa;font-size:10px;margin:24px 0 4px}
 </head>
 <body>
 <div class="app">
-<header><div class="brand"><div class="logo">🦎</div><div><h1>YEMI AI CONTENT STUDIO</h1><div class="sub">Satu pusat kendali kreatif</div></div></div><div class="avatar">MANAGER</div></header>
+<header><div class="brand"><div class="logo">🦎</div><div><h1>YEMI AI CONTENT STUDIO</h1><div class="sub">Satu pusat kendali kreatif</div></div></div><button class="avatar" onclick="show('manager')">MANAGER</button></header>
 
 <section id="home" class="panel active">
 <div class="hero"><div class="eyebrow">Control center</div><h2>Halo, Creator!<br>Studio siap dikembangkan.</h2><p>Pantau dua brand, kelola alur produksi, dan simpan progres dalam satu tempat.</p><span class="pill">● Dashboard prototype</span></div>
@@ -55,6 +55,21 @@ footer{text-align:center;color:#7891aa;font-size:10px;margin:24px 0 4px}
 <div class="grid"><button class="primary" onclick="show('tasks')">Lihat alur Agent</button><button class="secondary" onclick="show('notes')">Tambah catatan proyek</button></div>
 </section>
 
+<section id="manager" class="panel">
+<div class="hero">
+<div class="eyebrow">YEMI AI MANAGER</div>
+<h2>Pusat Kendali Studio</h2>
+<p>Koordinasikan AI LAB YEMI dan YEMI STORY dalam satu pusat kerja.</p>
+<span class="pill">● Manager workspace</span>
+</div>
+<div class="section-head"><h3>Divisi Studio</h3></div>
+<div class="agent-list">
+<div class="agent-list"><b>AI LAB YEMI</b><p>Tutorial dan tips AI.</p></div>
+<div class="agent-list"><b>YEMI STORY</b><p>Cerita animasi inspiratif.</p></div>
+</div>
+<div class="section-head"><h3>Status Manager</h3></div>
+<p>Koordinasi dilakukan melalui ChatGPT. Integrasi otomatis belum diaktifkan.</p>
+</section>
 <section id="agents" class="panel">
 <div class="eyebrow">Team workspace</div><div class="section-head"><h3>Tim Agent YEMI</h3><span class="muted">Koordinasi manual</span></div>
 <div class="agent-list">

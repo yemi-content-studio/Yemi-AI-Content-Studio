@@ -1,4 +1,4 @@
-const CACHE_NAME = "yemi-studio-v2";
+const CACHE_NAME = "yemi-studio-v3";
 
 const FILES_TO_CACHE = [
   "./",
